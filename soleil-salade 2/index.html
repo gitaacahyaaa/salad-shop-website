@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Soleil Salade — fresh salads and healthy bowls made daily in Paris.">
+<meta name="theme-color" content="#FFF3D6">
+<title>Soleil Salade — Sunshine in every bowl</title>
+<link rel="preload" href="assets/fonts/baloo-2-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/person.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body id="top">
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a class="logo" href="#top"><span class="lot" data-lottie></span>Soleil Salade</a>
+  <nav id="links">
+    <a href="#menu">Menu</a><a href="#story">Our story</a><a href="#deals">Deals</a><a href="#visit">Visit</a>
+  </nav>
+  <div class="nav-r">
+    <a class="pill y" href="#visit">Order now</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<!-- HERO: the tagline is partly covered by the person -->
+<section class="hero">
+  <div id="vanta"></div>
+  <h1>Sunshine<br class="m"> in<br class="d"> every<br class="m"> bowl!</h1>
+  <img class="fl f1" src="assets/img/yogurt.webp" alt="" width="540" height="540" decoding="async">
+  <img class="fl f2" src="assets/img/acai.webp" alt="" width="697" height="688" decoding="async">
+  <img class="person" src="assets/img/person.webp" alt="Smiling woman holding a plate of fresh salad" width="900" height="900" decoding="async" fetchpriority="high">
+  <div class="badge"><span class="lot big" data-lottie></span><b>Made fresh<br>every day</b></div>
+</section>
+
+<!-- DAILY MENU -->
+<section class="menu" id="menu">
+  <h2>Daily curated bowl menu</h2>
+  <div class="tiles">
+    <button class="tile" data-go="c-chicken"><img src="assets/img/chicken.webp" alt="" width="832" height="900" decoding="async" loading="lazy"><span>Chicken</span></button>
+    <button class="tile" data-go="c-caesar"><img src="assets/img/caesar.webp" alt="" width="630" height="686" decoding="async" loading="lazy"><span>Caesar</span></button>
+    <button class="tile on" data-go="c-acai"><img src="assets/img/acai.webp" alt="" width="697" height="688" decoding="async" loading="lazy"><span>Açaí</span></button>
+    <button class="tile" data-go="c-yogurt"><img src="assets/img/yogurt.webp" alt="" width="540" height="540" decoding="async" loading="lazy"><span>Yogurt</span></button>
+    <button class="tile" data-go="c-rainbow"><img src="assets/img/rainbow.webp" alt="" width="886" height="888" decoding="async" loading="lazy"><span>Rainbow</span></button>
+    <button class="tile" data-go="c-tofu"><img class="ph" src="assets/img/tofu.webp" alt="" width="750" height="926" decoding="async" loading="lazy"><span>Tofu</span></button>
+  </div>
+
+  <div class="cards">
+    <article class="card big dark" id="c-chicken">
+      <div class="tx"><h3>Grilled chicken garden</h3><p>Spiced chicken, roasted peppers and mixed leaves with lemon-herb dressing.</p><b class="price">€13.50</b><a class="pill c" href="#visit">Buy now</a></div>
+      <img class="bowl spin" data-s=".04" src="assets/img/chicken.webp" alt="Grilled chicken salad" width="832" height="900" decoding="async" loading="lazy">
+    </article>
+    <article class="card big yel" id="c-caesar">
+      <div class="tx"><h3>Sunny caesar</h3><p>Crisp romaine, grilled chicken, parmesan and golden croutons.</p><b class="price">€12.90</b><a class="pill g" href="#visit">Buy now</a></div>
+      <img class="bowl spin" data-s="-.04" src="assets/img/caesar.webp" alt="Chicken caesar salad" width="630" height="686" decoding="async" loading="lazy">
+    </article>
+    <article class="card sm dark2" id="c-acai">
+      <div class="tx"><h3>Açaí sun bowl</h3><b class="price">€10.90</b><a class="pill c" href="#visit">Buy now</a></div>
+      <img class="bowl spin" src="assets/img/acai.webp" alt="Açaí bowl" width="697" height="688" decoding="async" loading="lazy">
+    </article>
+    <article class="card sm light" id="c-yogurt">
+      <div class="tx"><h3>Berry yogurt crunch</h3><b class="price">€8.90</b><a class="pill g" href="#visit">Buy now</a></div>
+      <img class="bowl spin" src="assets/img/yogurt.webp" alt="Yogurt bowl" width="540" height="540" decoding="async" loading="lazy">
+    </article>
+    <article class="card sm dark" id="c-rainbow">
+      <div class="tx"><h3>Rainbow bowl</h3><b class="price">€11.50</b><a class="pill y" href="#visit">Buy now</a></div>
+      <img class="bowl spin" src="assets/img/rainbow.webp" alt="Rainbow bowl with broccoli, quinoa, corn and tomatoes" width="886" height="888" decoding="async" loading="lazy">
+    </article>
+    <article class="card big photo p-tofu" id="c-tofu">
+      <div class="tx"><h3>Tofu avocado bowl</h3><p>Sesame tofu, avocado, mango, pickled cabbage and lime.</p><b class="price">€12.90</b><a class="pill y" href="#visit">Buy now</a></div>
+    </article>
+    <article class="card big photo p-trio" id="c-trio">
+      <div class="tx"><h3>Grab &amp; go trio</h3><p>Three chef-picked salads, packed fresh for your next three lunches.</p><b class="price">€32.00</b><a class="pill y" href="#visit">Buy now</a></div>
+    </article>
+  </div>
+</section>
+
+<!-- PHOTO BANNER -->
+<section class="band" id="story">
+  <div class="gcard">
+    <h2>Sit, savor, or order fast — your bowl, your rules.</h2>
+    <p>Build your own at our fresh bar with 25+ toppings, or grab a ready-made bowl to go.</p>
+    <a class="pill y" href="#visit">Build yours</a>
+  </div>
+  <img class="side" src="assets/img/stack.webp" alt="Server holding three stacked salad bowls" width="564" height="752" decoding="async" loading="lazy">
+</section>
+
+<!-- MOSAIC -->
+<section class="mosaic">
+  <div class="m a">
+    <h3>Fresh built for every day</h3><a class="pill g" href="#menu">See menu</a>
+    <img class="spin" src="assets/img/caesar.webp" alt="" width="630" height="686" decoding="async" loading="lazy">
+    <img class="spin r" src="assets/img/chicken.webp" alt="" width="832" height="900" decoding="async" loading="lazy">
+  </div>
+  <div class="m b"><h3>Bold colours that feed you</h3><img src="assets/img/tofu.webp" alt="Hands holding a tofu and avocado bowl" width="750" height="926" decoding="async" loading="lazy"></div>
+  <div class="m c"><h3>Sweet starts that last</h3><img class="spin" src="assets/img/acai.webp" alt="" width="697" height="688" decoding="async" loading="lazy"></div>
+</section>
+
+<!-- DEALS -->
+<section class="deals" id="deals">
+  <div class="gcard">
+    <h2>More bowls, more savings!</h2>
+    <div class="deal"><span>Lunch combo: salad + drink</span><b>€14.90</b></div>
+    <div class="deal"><span>Two bowls to share</span><b>€21.00</b></div>
+    <div class="deal"><span>Meal-prep: 5 salads</span><b>€49.00</b></div>
+    <a class="pill y" href="#visit">Claim a deal</a>
+  </div>
+  <img class="side" src="assets/img/girl.webp" alt="Woman winking with a cherry tomato and a salad bowl" width="626" height="417" decoding="async" loading="lazy">
+</section>
+
+<!-- CTA + CONTACT -->
+<section class="cta" id="visit">
+  <img class="spin cl" src="assets/img/caesar.webp" alt="" width="630" height="686" decoding="async" loading="lazy">
+  <img class="spin cr" src="assets/img/chicken.webp" alt="" width="832" height="900" decoding="async" loading="lazy">
+  <h2>Hungry? We are ready.</h2>
+  <p>12 Rue des Lilas, 75011 Paris, France<br>Mon–Sat 10:00–20:00 · Sun 11:00–17:00</p>
+  <div class="row">
+    <a class="pill g" href="https://wa.me/33123456789" target="_blank" rel="noopener">Order on WhatsApp</a>
+    <a class="pill c" href="#instagram">Instagram</a><a class="pill c" href="#tiktok">TikTok</a>
+    <a class="pill c" href="#grabfood">GrabFood</a><a class="pill c" href="#gofood">GoFood</a>
+  </div>
+</section>
+<footer>© 2026 Soleil Salade — Sunshine in every bowl.</footer>
+
+<!-- Placeholder page for social links -->
+<div class="pg" id="pg"><div><span class="lot big" data-lottie></span><h2 id="pgt"></h2><p>Placeholder page. Put the real profile link here later.</p><a class="pill g" href="#top">Back to home</a></div></div>
+</body>
+</html>
