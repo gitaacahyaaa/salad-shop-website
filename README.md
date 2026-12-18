@@ -104,25 +104,5 @@ cd soleil-salade
 
 No build tools or package installation are required.
 
-## ⚡ Performance & Accessibility
 
-- Optimized WebP images.
-- Lazy loading for below-the-fold images.
-- Locally bundled fonts.
-- Responsive navigation.
-- Keyboard focus indicators.
-- Reduced-motion preferences.
-- Conditional loading of resource-intensive visual effects.
-
-## 📌 Project Notes
-
-This project is a frontend website concept for a fictional healthy food brand.
-
-Ordering buttons and social media destinations are currently presentation placeholders and are not connected to a real ordering or payment system.
-
-## 👩‍💻 Author
-
-Created with creativity and attention to detail.
-
-**Gita Cahya**
 
