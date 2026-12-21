@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/img/hero.webp" alt="Soleil Salade" width="100%" />
-
 # ☀️ Soleil Salade
 
 ### *Sunshine in every bowl!*
