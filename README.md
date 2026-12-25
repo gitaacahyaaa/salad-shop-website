@@ -133,7 +133,7 @@ soleil-salade/
 
 ```bash
 # 1. Clone the repository
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/gitaacahyaaa/soleil-salade.git
 
 # 2. Go to the project folder
 cd soleil-salade
